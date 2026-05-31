@@ -27,18 +27,15 @@ export default function Contact() {
   ];
 
   return (
-    <section
-      className="py-16 scroll-my-16 md:py-24 md:scroll-my-8"
-      id="contact"
-    >
+    <section className="scroll-my-32" id="contact">
       <Container>
         <div className="text-center space-y-16">
           <div className="space-y-4">
             <h3 className="text-2xl ">Get In Touch</h3>
             <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              I'm always interested in new opportunities and collaborations.
-              Whether you have a project in mind or just want to say hello, feel
-              free to reach out.
+              I&apos;m always interested in new opportunities and
+              collaborations. Whether you have a project in mind or just want to
+              say hello, feel free to reach out.
             </p>
           </div>
 

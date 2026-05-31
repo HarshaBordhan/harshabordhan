@@ -4,7 +4,10 @@ import Container from "@/components/container/Container";
 import { FramerButton } from "@/components/FramerButton";
 import { useEffect, useState } from "react";
 import { Button } from "./reusable/button";
-import { Download } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
+import { IconContext } from "react-icons";
+import Link from "next/link";
+// import { Download } from "lucide-react";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -45,7 +48,10 @@ export default function Navbar() {
       <Container>
         <div>
           <div className="flex justify-between items-center py-6">
-            <div className="text-lg cursor-pointer hover:text-muted-foreground duration-200">
+            <div
+              className="text-lg cursor-pointer hover:text-muted-foreground duration-200"
+              onClick={() => setionScrolled("#hero")}
+            >
               HarshaDev
             </div>
             <div className="flex items-center gap-6">
@@ -60,14 +66,28 @@ export default function Navbar() {
                   </FramerButton>
                 </div>
               ))}
-              <Button
+
+              {/* <Button
                 variant="outline"
                 size="lg"
                 className="self-start gap-2 cursor-pointer"
               >
                 <Download size={5} />
                 Download CV
-              </Button>
+              </Button> */}
+
+              <Link href="https://wa.me/01925140167" target="_blank">
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="self-start gap-2 cursor-pointer"
+                >
+                  <IconContext.Provider value={{ size: "20px" }}>
+                    <FaWhatsapp />
+                  </IconContext.Provider>
+                  Whatsapp
+                </Button>
+              </Link>
             </div>
           </div>
         </div>

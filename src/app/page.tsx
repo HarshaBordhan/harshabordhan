@@ -1,4 +1,4 @@
-import Hero from "@/components/Hero";
+import { HeroWrapper } from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import About from "@/components/About";
 import Footer from "@/components/Footer";
@@ -9,8 +9,8 @@ export default function Home() {
   return (
     <div className="min-h-screen w-auto font-inter">
       <Navbar />
-      <main>
-        <Hero />
+      <main className="flex flex-col gap-32 sm:gap-48">
+        <HeroWrapper />
         <About />
         <Work />
         <Contact />
