@@ -35,7 +35,7 @@ export default function About() {
               <h3 className="text-xl font-normal">About</h3>
               <p className="text-muted-foreground">
                 I'm a frontend developer with a passion for creating exceptional
-                user experiences. With 2+ years of experience in modern web
+                user experiences. With 2.5+ years of experience in modern web
                 development, I specialize in building responsive, accessible
                 applications using React and TypeScript.
               </p>
