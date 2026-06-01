@@ -32,7 +32,7 @@ const Hero = () => {
                 {/* Harsha Development */}
                 {/* Code writer */}
               </h2>
-              <p className="max-w-[450px] text-lg font-medium text-neutral-400 font-dm-sans whitespace-pre-wrap break-words text-center sm:text-left">
+              <p className="max-w-[450px] text-lg font-medium text-neutral-400 font-dm-sans whitespace-pre-wrap wrap-break-word text-center sm:text-left">
                 Creating fast, flexible, and effective frontend solutions that
                 fit effortlessly into your established systems
               </p>
@@ -72,7 +72,7 @@ const Hero = () => {
               </Link>
 
               <span className="text-muted-foreground">Scroll to explore</span>
-              <div className="absolute hidden sm:block -bottom-[140%]">
+              <div className="absolute hidden sm:block bottom-[-140%]">
                 <Button
                   className="w-10 h-10 rounded-full border border-border cursor-pointer hover:bg-muted transition-all duration-300 animate-bounce"
                   variant="ghost"
