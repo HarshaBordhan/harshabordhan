@@ -12,7 +12,7 @@ export default function Work() {
       description:
         "A fast, modern platform for seamless online finance applications.",
       image: "Helvet.png",
-      github: "https://github.com/HarshaBordhan/Helvet-Finance",
+      // github: "https://github.com/HarshaBordhan/Helvet-Finance",
       preview: "https://helvet-finance.vercel.app",
       category: ["Finance", "Banking", "Loan"],
     },
@@ -21,7 +21,7 @@ export default function Work() {
       description:
         "A calming meditation experience with customizable lights, sounds and guidance.",
       image: "Unwynd.png",
-      github: "https://github.com/thatpollen/unwynd",
+      // github: "https://github.com/thatpollen/unwynd",
       preview: "https://unwynd.vercel.app",
       category: ["E-commerce", "Product"],
     },
